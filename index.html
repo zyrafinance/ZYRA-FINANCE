@@ -2,10 +2,20 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zyra</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Zyra Finance</title>
+
+  <!-- Ícone na aba e na tela inicial do celular -->
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="apple-touch-icon" href="logo.png">
+
+  <!-- "Adicionar à Tela de Início": abre como aplicativo, sem a barra do navegador -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Zyra Finance">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#1e1b4b">
+
   <style>
     * {
       margin: 0;
@@ -16,7 +26,7 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
-      background-color: #0a0a0a;
+      background-color: #1e1b4b;
     }
     iframe {
       width: 100%;
@@ -27,9 +37,13 @@
   </style>
 </head>
 <body>
-  <iframe id="appFrame" src="https://script.google.com/macros/s/AKfycbzbBf3vO9jRl4SUm4TInmdpN7Bl4hCXLrx5JiBjUKdkzthrgsSzO5bRvIkoUG0rBL3JZA/exec" allow="clipboard-write"></iframe>
+  <iframe id="appFrame"
+          src="https://script.google.com/macros/s/AKfycbzbBf3vO9jRl4SUm4TInmdpN7Bl4hCXLrx5JiBjUKdkzthrgsSzO5bRvIkoUG0rBL3JZA/exec"
+          allow="clipboard-write"
+          title="Zyra Finance"></iframe>
 
   <script>
+    // Repassa parâmetros do link (ex.: ?view=painel abre direto no Painel).
     const params = window.location.search;
     if (params) {
       const iframe = document.getElementById('appFrame');
