@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zyra</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #0a0a0a;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" src="https://script.google.com/macros/s/AKfycbwRoQUedOWRy6K2Zs_Zzv3UzCKwbEW1LQ2tgkdMLYLACnpUVeCIsEiMq9S5kQOGj9xDuQ/exec" allow="clipboard-write"></iframe>
+
+  <script>
+    const params = window.location.search;
+    if (params) {
+      const iframe = document.getElementById('appFrame');
+      iframe.src = iframe.src + params;
+    }
+  </script>
+</body>
+</html>
